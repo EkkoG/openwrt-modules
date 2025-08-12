@@ -1,0 +1,11 @@
+name: "ssh-permission"
+version: "1.0.0"
+description:
+  en: "Configure SSH access permissions and security settings"
+  zh_CN: "配置 SSH 访问权限和安全设置"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["ssh", "security", "permission", "access"]
+category: "system"

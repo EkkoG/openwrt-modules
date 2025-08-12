@@ -1,0 +1,11 @@
+name: "opkg-mirror"
+version: "1.0.0"
+description:
+  en: "Configure opkg package manager to use mirror repositories"
+  zh_CN: "配置 opkg 包管理器使用镜像源"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["opkg", "mirror", "package-manager", "repository"]
+category: "system"

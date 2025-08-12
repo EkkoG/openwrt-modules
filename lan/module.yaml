@@ -1,0 +1,21 @@
+name: "lan"
+version: "1.0.0"
+description:
+  en: "LAN Network Configuration"
+  zh_CN: "LAN 网络配置"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["network", "lan", "configuration"]
+category: "network"
+
+parameterized_files:
+  - file: "files/etc/uci-defaults/89-lan"
+    parameters:
+      - name: "LAN_IP"
+        required: true
+        default: "192.168.2.1"
+        description: "LAN IP address for the router"
+        validation:
+          pattern: "^\\d+\\.\\d+\\.\\d+\\.\\d+$"

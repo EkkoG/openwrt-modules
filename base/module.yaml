@@ -1,0 +1,22 @@
+name: "base"
+version: "1.0.0"
+description:
+  en: "Essential OpenWrt packages and Chinese language support"
+  zh_CN: "OpenWrt 基础软件包和中文语言支持"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["base", "luci", "language", "essential"]
+category: "system"
+
+packages:
+  - "zoneinfo-all"
+  - "luci"
+  - "luci-compat"
+  - "luci-lib-ipkg"
+  - "-dnsmasq"
+  - "dnsmasq-full"
+  - "luci-i18n-base-zh-cn"
+  - "luci-i18n-firewall-zh-cn"
+  - "openssl-util"

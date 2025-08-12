@@ -1,0 +1,21 @@
+name: "pppoe"
+version: "1.0.0"
+description:
+  en: "PPPoE WAN connection configuration"
+  zh_CN: "PPPoE WAN 连接配置"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["network", "pppoe", "wan", "connection"]
+category: "network"
+
+parameterized_files:
+  - file: "files/etc/uci-defaults/89-pppoe"
+    parameters:
+      - name: "PPPOE_USERNAME"
+        required: true
+        description: "PPPoE username provided by ISP"
+      - name: "PPPOE_PASSWORD"
+        required: true
+        description: "PPPoE password provided by ISP"

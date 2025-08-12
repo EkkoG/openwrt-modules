@@ -1,0 +1,11 @@
+name: "nikki-as-default"
+version: "1.0.0"
+description:
+  en: "Configure Nikki (Mihomo) as the default proxy for new interfaces"
+  zh_CN: "配置 Nikki (Mihomo) 作为新接口的默认代理"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["nikki", "mihomo", "default", "proxy", "hotplug"]
+category: "network"

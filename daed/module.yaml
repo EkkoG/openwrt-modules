@@ -1,0 +1,17 @@
+name: "daed"
+version: "1.0.0"
+description:
+  en: "Daed proxy client with advanced routing and traffic management"
+  zh_CN: "Daed 代理客户端，具有高级路由和流量管理功能"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["proxy", "daed", "network", "traffic-management"]
+category: "network"
+
+packages:
+  - "daed-geoip"
+  - "daed-geosite"
+  - "luci-app-daed"
+  - "kmod-veth"

@@ -1,0 +1,11 @@
+name: "system"
+version: "1.0.0"
+description:
+  en: "Basic system configuration and optimizations"
+  zh_CN: "基本系统配置和优化"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["system", "configuration", "optimization"]
+category: "system"

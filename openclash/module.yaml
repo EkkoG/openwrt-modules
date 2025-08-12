@@ -1,0 +1,42 @@
+name: "openclash"
+version: "1.0.0"
+description:
+  en: "OpenClash proxy service with Clash Meta kernel and web management interface"
+  zh_CN: "OpenClash 代理服务，配备 Clash Meta 内核和网页管理界面"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["openclash", "proxy", "clash", "meta", "web-ui"]
+category: "network"
+
+feeds:
+  - name: "mihomo"
+    url: "https://ghproxy.imciel.com/https://downloads.sourceforge.net/project/ekko-openwrt-dist/mihomo/{{PACKAGE_ARCH}}"
+    full_version_mode: false
+    type: "src/gz"
+
+packages:
+  - "luci-app-openclash"
+  - "clash-meta-for-openclash"
+
+downloads:
+  - url: "{{CLASH_CONFIG_URL}}"
+    name: "config.yaml"
+    headers:
+      - "User-Agent: clash"
+    path: "files/etc/openclash/config/config.yaml"
+
+parameterized_files:
+  - file: "files/etc/uci-defaults/90-openclash"
+    parameters:
+      - name: "CLASH_CONFIG_URL"
+        required: true
+        description: "Clash configuration subscription URL"
+        validation:
+          pattern: "^https://.*$"
+      - name: "DASHBOARD_PASSWORD"
+        required: false
+        description: "Admin panel password (optional; auto-generated if not set)"
+        validation:
+          pattern: "^[a-zA-Z0-9]+$"

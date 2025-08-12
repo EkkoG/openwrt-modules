@@ -1,0 +1,72 @@
+# OpenWrt 模块规范定义
+# 版本: 1.0
+
+# 模块基本信息
+name: "模块名称"
+version: "1.0.0"
+description: #必须有英文, 其他可选
+  zh_CN: "模块描述"
+  en: "Module description"
+author: "作者"
+email: "作者邮箱"
+website: "https://example.com"
+license: "MIT"
+tags: ["luci", "openwrt"]
+category: "network"
+
+# Feed 源配置
+feeds:
+  - name: "feed名称"  # feed 标识符
+    url: "https://example.com/packages/{{PACKAGE_ARCH}}/{{FEED_VERSION}}" # 支持官方的规范， 支持替换版本号和架构，支持大版本模式和版本号模式, SNAPSHOT 分支会自动替换 SNAPSHOT 为版本号
+    full_version_mode: false # 默认 true， 24.10.2 和 24.10 的区别
+    type: "src/gz"  # feed 类型: src/gz, src-git 等等
+
+# usign 签名密钥
+keys:
+  - id: "0abda65a492b4887"  # 密钥 ID
+    comment: "OpenWRT usign key"  # 密钥说明
+    content: |  # 密钥内容
+      untrusted comment: OpenWRT usign key
+      RWQKvaZaSStIhx4t06ISyV42CIpK7niKfR+Yro/WHiKLa122SEh2j3Z4
+
+# 用来下载 geosite 数据库等等
+downloads:
+  - url: "https://github.com/openwrt/luci/archive/refs/heads/master.zip"
+    name: "luci-app-nikkii"
+    headers:
+      - "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    path: "files/etc/config/nikkii" # 只能下载到files目录下
+  - url: "{{DOWNLOAD_URL}}"
+    name: "文件名"
+    headers:
+      - "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    path: "files/etc/config/nikkii" # 只能下载到files目录下
+
+# 软件包配置
+packages:
+  - "luci-app-nikkii"
+
+# 参数化文件配置，若文件中包含参数，则需要配置参数化文件， 没有参数的文件不需要配置
+parameterized_files:
+  - file: "files/etc/config/nikkii"
+    # 参数定义
+    parameters:
+      - name: "LAN_IP"
+        required: true
+        default: "192.168.1.1"
+        description: "LAN IP地址"
+        validation:
+          pattern: "^\\d+\\.\\d+\\.\\d+\\.\\d+$"
+      
+      - name: "CLASH_CONFIG_URL"
+        required: false
+        description: "Clash配置文件URL"
+        validation:
+          pattern: "^https://.*$"
+      
+      - name: "ROOT_PASSWORD"
+        required: true
+        default: "8bc7a9bcbfc5"
+        description: "root用户密码"
+        validation:
+          pattern: "^[a-zA-Z0-9]+$"

@@ -1,0 +1,45 @@
+name: "passwall"
+version: "1.0.0"
+description:
+  en: "PassWall proxy client with advanced routing features"
+  zh_CN: "PassWall 代理客户端，具有高级路由功能"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["proxy", "passwall", "network", "routing"]
+category: "network"
+
+feeds:
+  - name: "passwall_luci"
+    url: "https://ghproxy.imciel.com/https://downloads.sourceforge.net/project/openwrt-passwall-build/releases/packages-{{FEED_VERSION}}/{{PACKAGE_ARCH}}/passwall_luci"
+    full_version_mode: false
+    type: "src/gz"
+  - name: "passwall_packages"
+    url: "https://ghproxy.imciel.com/https://downloads.sourceforge.net/project/openwrt-passwall-build/releases/packages-{{FEED_VERSION}}/{{PACKAGE_ARCH}}/passwall_packages"
+    full_version_mode: false
+    type: "src/gz"
+  - name: "passwall2"
+    url: "https://ghproxy.imciel.com/https://downloads.sourceforge.net/project/openwrt-passwall-build/releases/packages-{{FEED_VERSION}}/{{PACKAGE_ARCH}}/passwall2"
+    full_version_mode: false
+    type: "src/gz"
+
+keys:
+  - id: "0abda65a492b4887"
+    comment: "OpenWRT usign key of dianlujitao"
+    content: |
+      untrusted comment: OpenWRT usign key of dianlujitao
+      RWQKvaZaSStIhx4t06ISyV42CIpK7niKfR+Yro/WHiKLa122SEh2j3Z4
+
+packages:
+  - "luci-i18n-passwall-zh-cn"
+
+parameterized_files:
+  - file: "files/etc/uci-defaults/90-passwall"
+    parameters:
+      - name: "PASSWALL_SUBSCRIBE_URL"
+        required: true
+        default: "https://passwall.example.com/subscribe"
+        description: "PassWall subscription URL"
+        validation:
+          pattern: "^https://.*$"

@@ -1,0 +1,11 @@
+name: "add-all-device-to-lan"
+version: "1.0.0"
+description:
+  en: "Add all network interfaces to LAN bridge"
+  zh_CN: "将所有网络接口添加到 LAN 桥接"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["lan", "bridge", "network", "interfaces"]
+category: "network"

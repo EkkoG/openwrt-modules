@@ -1,0 +1,44 @@
+name: "openwrt-nikki"
+version: "1.0.0"
+description:
+  en: "OpenWrt Nikki (Mihomo) proxy client with advanced features"
+  zh_CN: "OpenWrt Nikki (Mihomo) 代理客户端，具有高级功能"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["proxy", "clash", "mihomo", "network"]
+category: "network"
+
+feeds:
+  - name: "nikki"
+    url: "https://nikkinikki.pages.dev/openwrt-{{FEED_VERSION}}/{{PACKAGE_ARCH}}/nikki"
+    full_version_mode: false
+    type: "src/gz"
+
+keys:
+  - id: "ab017c88aab7a08b"
+    comment: "MihomoTProxy"
+    content: |
+      untrusted comment: MihomoTProxy
+      RWSrAXyIqregizvXvG9kJI/JoTkaCCPDy6CQrrVQ4IZ8Qgu+iWMql0UW
+
+packages:
+  - "luci-i18n-nikki-zh-cn"
+
+downloads:
+  - url: "{{CLASH_CONFIG_URL}}"
+    name: "subscription.yaml"
+    headers:
+      - "User-Agent: clash"
+    path: "files/etc/nikki/subscriptions/subscription.yaml"
+
+parameterized_files:
+  - file: "files/etc/uci-defaults/90-mihomo"
+    parameters:
+      - name: "CLASH_CONFIG_URL"
+        required: true
+        default: "https://example.com/config.yml"
+        description: "Clash/Mihomo subscription URL"
+        validation:
+          pattern: "^https://.*$"

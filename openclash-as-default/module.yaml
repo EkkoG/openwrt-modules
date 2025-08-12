@@ -1,0 +1,11 @@
+name: "openclash-as-default"
+version: "1.0.0"
+description:
+  en: "Automatically start OpenClash service on boot with network wait"
+  zh_CN: "开机自动启动 OpenClash 服务，首次启动时等待网络连接"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["openclash", "autostart", "boot", "network"]
+category: "network"

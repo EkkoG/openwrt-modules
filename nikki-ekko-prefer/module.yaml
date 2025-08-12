@@ -1,0 +1,11 @@
+name: "nikki-ekko-prefer"
+version: "1.0.0"
+description:
+  en: "Nikki with Ekko's preferred configuration and custom mixin settings"
+  zh_CN: "Nikki 与 Ekko 首选配置和自定义混合设置"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["nikki", "mihomo", "custom", "preference", "mixin"]
+category: "network"

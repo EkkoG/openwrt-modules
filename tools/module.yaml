@@ -1,0 +1,21 @@
+name: "tools"
+version: "1.0.0"
+description:
+  en: "Essential network and system diagnostic tools"
+  zh_CN: "必要的网络和系统诊断工具"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["tools", "network", "diagnostic", "utilities"]
+category: "applications"
+
+packages:
+  - "bind-dig"
+  - "wget"
+  - "curl"
+  - "vim-full"
+  - "diffutils"
+  - "nping"
+  - "tcpdump"
+  - "conntrack"

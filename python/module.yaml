@@ -1,0 +1,14 @@
+name: "python"
+version: "1.0.0"
+description:
+  en: "Python 3 runtime for OpenWrt"
+  zh_CN: "OpenWrt 的 Python 3 运行时"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["python", "runtime", "development"]
+category: "applications"
+
+packages:
+  - "python3-light"

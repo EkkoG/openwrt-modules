@@ -1,0 +1,14 @@
+name: "argon"
+version: "1.0.0"
+description:
+  en: "Argon Theme for LuCI web interface"
+  zh_CN: "为 LuCI 网页界面提供 Argon 主题"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "Apache-2.0"
+tags: ["theme", "luci", "ui"]
+category: "applications"
+
+packages:
+  - "luci-theme-argon"

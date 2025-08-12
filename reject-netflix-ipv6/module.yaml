@@ -1,0 +1,11 @@
+name: "reject-netflix-ipv6"
+version: "1.0.0"
+description:
+  en: "Block Netflix IPv6 connections to force IPv4"
+  zh_CN: "阻止 Netflix IPv6 连接，强制使用 IPv4"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["netflix", "ipv6", "block", "dns"]
+category: "network"

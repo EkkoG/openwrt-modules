@@ -1,0 +1,11 @@
+name: "prefer-ipv6-settings"
+version: "1.0.0"
+description:
+  en: "Configure system to prefer IPv6 over IPv4"
+  zh_CN: "配置系统优先使用 IPv6"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["ipv6", "network", "preference"]
+category: "network"

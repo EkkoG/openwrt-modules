@@ -1,0 +1,17 @@
+name: "statistics"
+version: "1.0.0"
+description:
+  en: "System statistics and monitoring tools with temperature display"
+  zh_CN: "系统统计和监控工具，包含温度显示"
+author: "Ekko"
+email: "beijiu572@gmail.com"
+website: "https://github.com/EkkoG/openwrt-modules"
+license: "MIT"
+tags: ["monitoring", "statistics", "temperature", "collectd"]
+category: "applications"
+
+packages:
+  - "luci-app-temp-status"
+  - "luci-app-statistics"
+  - "collectd-mod-irq"
+  - "collectd-mod-sensors"
