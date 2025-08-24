@@ -21,8 +21,7 @@ packages:
   - "clash-meta-for-openclash"
 
 downloads:
-  - url: "{{CLASH_CONFIG_URL}}"
-    name: "config.yaml"
+  - name: "config.yaml"
     headers:
       - "User-Agent: clash"
     path: "files/etc/openclash/config/config.yaml"

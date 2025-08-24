@@ -27,8 +27,7 @@ packages:
   - "luci-i18n-nikki-zh-cn"
 
 downloads:
-  - url: "{{CLASH_CONFIG_URL}}"
-    name: "subscription.yaml"
+  - name: "subscription.yaml"
     headers:
       - "User-Agent: clash"
     path: "files/etc/nikki/subscriptions/subscription.yaml"
